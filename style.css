@@ -1,0 +1,15 @@
+/* Colors and pattern are the same as in AppBackground.swift of the app. */
+:root{color-scheme:light dark;--text:#1c1c1e;--link:#0a5fd0;--from:rgb(222,227,255);--to:rgb(242,222,245);--digits:rgba(97,102,252,.07);--card:rgba(255,255,255,.7)}
+@media(prefers-color-scheme:dark){:root{--text:#f2f2f7;--link:#7ab4ff;--from:rgb(23,23,61);--to:rgb(8,8,18);--digits:rgba(255,255,255,.04);--card:rgba(60,60,80,.35)}}
+html{background:var(--from)}
+body{font:17px/1.55 -apple-system,system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:1.5rem 1.25rem 4rem;color:var(--text)}
+body::before,body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none}
+body::before{background:linear-gradient(to bottom right,var(--from),var(--to))}
+body::after{background:var(--digits);-webkit-mask:url(digits.png) 0 0/360px 360px;mask:url(digits.png) 0 0/360px 360px}
+h1{font-size:1.9rem;line-height:1.2}
+h2{font-size:1.5rem;margin:0 0 .75rem}
+h3{font-size:1.1rem;margin:1.6rem 0 0}
+h3+p{margin-top:.3rem}
+section{background:var(--card);border-radius:1rem;padding:1.25rem 1.25rem .5rem;margin-top:1.5rem;overflow-wrap:break-word}
+a{color:var(--link)}
+nav a{margin-right:1rem}
